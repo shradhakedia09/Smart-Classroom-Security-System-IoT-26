@@ -117,23 +117,11 @@ Each classroom operates independently while continuously communicating with the 
 * Cloud Deployment
 * Role-Based Access Control
 
----
-
-## Repository Structure
-
-```
-├── firmware/
-├── dashboard/
-├── backend/
-├── hardware/
-├── images/
-├── README.md
-```
-
+  
 ---
 ## Authors
 
-Shradha Kedia
-Suhaan Dabra
-Suravaram Pranay Reddy
-Jishnu Madhav
+* Shradha Kedia
+* Suhaan Dabra
+* Suravaram Pranay Reddy
+* Jishnu Madhav
